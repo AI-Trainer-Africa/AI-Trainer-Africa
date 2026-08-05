@@ -6,13 +6,11 @@ Welcome to the official GitHub repository of **AI Trainer Africa**.
 
 Our mission is to make Artificial Intelligence education practical, accessible, and impactful for learners, educators, professionals, entrepreneurs, and organizations across Africa.
 
----
 
 ## 🎯 Our Vision
 
-To become Africa's leading AI education and digital innovation community.
+To become Africa's most trusted platform for practical AI education, enabling every learner and professional to confidently use artificial intelligence for learning, work, innovation, and lifelong success.
 
----
 
 ## 🚀 What We Build
 
@@ -25,8 +23,6 @@ To become Africa's leading AI education and digital innovation community.
 - Open-source Learning Materials
 - Digital Skills Resources
 
----
-
 ## 🎓 Who We Serve
 
 - Students
@@ -38,7 +34,6 @@ To become Africa's leading AI education and digital innovation community.
 - Businesses
 - Government Organizations
 
----
 
 ## 🌍 Join Our Community
 
@@ -50,10 +45,8 @@ Follow AI Trainer Africa across our platforms.
 - X (Twitter)
 - LinkedIn
 
----
-
 ## ❤️ Our Mission
 
-Empowering Africa Through Artificial Intelligence.
+To empower educators, students, professionals, entrepreneurs, and organizations across Africa with practical artificial intelligence skills that enhance learning, productivity, innovation, and sustainable growth.
 
 Together, we are building the next generation of AI innovators.
