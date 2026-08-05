@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="AI Trainer Africa Logo" width="220">
+<img src="logo.png" alt="AI Trainer Africa Logo" width="220">
 </p>
 
 <h1 align="center">AI Trainer Africa</h1>
