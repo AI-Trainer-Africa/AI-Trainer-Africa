@@ -1,8 +1,24 @@
-# 🌍 AI Trainer Africa
+<p align="center">
+  <img src="assets/logo.png" alt="AI Trainer Africa Logo" width="220">
+</p>
 
-> **Empowering Africa Through Artificial Intelligence**
+<h1 align="center">AI Trainer Africa</h1>
+
+<p align="center">
+Empowering Africa Through Artificial Intelligence
+</p>
+
+<p align="center">
+
+AI Education • Digital Skills • Open Learning • Innovation
+
+</p>
+
 
 Welcome to the official GitHub repository of **AI Trainer Africa**.
+
+Our mission is to make Artificial Intelligence education practical, accessible, and impactful for learners, educators, professionals, entrepreneurs, and organizations across Africa.
+
 
 Our mission is to make Artificial Intelligence education practical, accessible, and impactful for learners, educators, professionals, entrepreneurs, and organizations across Africa.
 
